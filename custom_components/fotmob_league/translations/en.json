@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "FotMob League",
+        "description": "Enter the League ID from FotMob.",
+        "data": {
+          "league_id": "League ID"
+        }
+      }
+    }
+  }
+}

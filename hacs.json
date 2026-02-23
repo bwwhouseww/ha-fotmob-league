@@ -1,0 +1,9 @@
+{
+  "name": "FotMob League",
+  "content_in_root": false,
+  "domains": [
+    "fotmob_league"
+  ],
+  "homeassistant": "2023.8.0",
+  "render_readme": true
+}
